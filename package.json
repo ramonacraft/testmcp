@@ -27,7 +27,8 @@
     "proxy-addr": "2.0.8",
     "source-map-js": "1.2.2",
     "vite": "8.2.4",
-    "minimatch": "11.0.9",
+    "minimatch": "11.0.13",
+    "cross-spawn": "7.1.2",
     "qs": "6.17.1",
     "zod": "4.6.7",
     "express@4": {
